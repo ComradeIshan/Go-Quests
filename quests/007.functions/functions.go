@@ -35,9 +35,9 @@ func MaxMin(nums ...int) (int, int, error) {
 	if len(nums) == 0 {
 		return 0, 0, errors.New("Wrong")
 	}
-		max := nums[0]
-		min := nums[0]
-		for _, value := range nums {
+	max := nums[0]
+	min := nums[0]
+	for _, value := range nums {
 			if value > max{
 				max = value
 			} else if value < min{
